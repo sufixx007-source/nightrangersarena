@@ -1,60 +1,25 @@
-import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
-import "./globals.css";
+import type { Metadata, Viewport } from 'next';
+import { Chakra_Petch, Figtree } from 'next/font/google';
+import { SITE } from '@/data/site';
+import './globals.css';
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
+const display = Chakra_Petch({ variable: '--font-display', subsets: ['latin'], weight: ['600', '700'] });
+const text = Figtree({ variable: '--font-text', subsets: ['latin'] });
 
 export const metadata: Metadata = {
-  title: "Night Rangers Arena | High-Performance Mobile Game Studio",
-  description: "Night Rangers Arena is a premier mobile game development studio crafting high-fidelity simulations and immersive gaming experiences. Explore our collection of world-class mobile titles.",
-  keywords: ["Night Rangers Arena", "Mobile Games", "Android Games", "Google Play Developer", "Game Studio", "Simulators"],
-  openGraph: {
-    title: "Night Rangers Arena | Premier Mobile Game Developer",
-    description: "Immersive mobile gaming experiences built for the ultimate player.",
-    url: "https://nightrangersarena.com",
-    siteName: "Night Rangers Arena",
-    images: [
-      {
-        url: "/og-image.png", // User would need to provide this or I can generate a placeholder
-        width: 1200,
-        height: 630,
-      },
-    ],
-    locale: "en_US",
-    type: "website",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Night Rangers Arena | Premier Mobile Game Developer",
-    description: "Immersive mobile gaming experiences built for the ultimate player.",
-    creator: "@NightRangersArena",
-  },
-  icons: {
-    icon: "/companyIcon.png",
-    apple: "/companyIcon.png",
-  },
+  metadataBase: new URL(SITE.url),
+  title: { default: `${SITE.name}: free Android games`, template: `%s | ${SITE.name}` },
+  description: `${SITE.name} makes free Android games that start fast, run on modest phones and need no account.`,
+  openGraph: { title: SITE.name, description: 'Free Android games that run on modest phones.', url: '/', siteName: SITE.name, images: ['/logo-640.webp'], locale: 'en_US', type: 'website' },
+  icons: { icon: '/logo-128.webp', apple: '/logo-128.webp' },
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export const viewport: Viewport = { themeColor: '#14205a' };
+
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className="scroll-smooth">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
-        {children}
-      </body>
+    <html lang="en">
+      <body className={`${display.variable} ${text.variable}`}>{children}</body>
     </html>
   );
 }

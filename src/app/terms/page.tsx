@@ -1,55 +1,25 @@
-import React from 'react';
-import Navbar from '@/components/Navbar';
-import Footer from '@/components/Footer';
+import type { Metadata } from 'next';
+import LegalPage, { type Section } from '@/components/LegalPage';
+import { SITE } from '@/data/site';
 
-export default function TermsOfService() {
-  return (
-    <main className="min-h-screen bg-white">
-      <Navbar />
-      <div className="container mx-auto px-6 pt-32 pb-20">
-        <div className="max-w-4xl mx-auto">
-          <h1 className="section-title mb-10">Terms of Service</h1>
-          <div className="prose prose-slate max-w-none text-slate-600 space-y-6 text-lg">
-            <p><strong>Last Updated: {new Date().toLocaleDateString()}</strong></p>
-            
-            <section>
-              <h2 className="text-2xl font-bold text-slate-900 mb-4">1. Acceptance of Terms</h2>
-              <p>By accessing or using Night Rangers Arena games and services, you agree to be bound by these Terms of Service. If you do not agree, please do not use our services.</p>
-            </section>
+export const metadata: Metadata = {
+  title: 'Terms of Service',
+  description: 'The terms for playing Night Rangers Arena games.',
+  alternates: { canonical: '/terms' },
+};
 
-            <section>
-              <h2 className="text-2xl font-bold text-slate-900 mb-4">2. Use of Service</h2>
-              <p>Our games are intended for entertainment purposes. You agree to use our services only for lawful purposes and in accordance with these Terms.</p>
-            </section>
+const sections: Section[] = [
+  { id: 'accept', title: 'Using our games', body: <p>These terms apply to every game published by {SITE.name} and to this website. By installing or playing a game you agree to them. If you do not agree, please do not use the game.</p> },
+  { id: 'licence', title: 'What you may do', body: <p>We give you a personal, non-exclusive right to install and play our games on your devices for entertainment. You may share screenshots and videos of your play. You may not copy, sell, modify or reverse engineer a game, or remove its notices, except where the law allows it.</p> },
+  { id: 'fair', title: 'Fair play', body: <p>Do not use our games for anything unlawful, do not interfere with how they work, and do not create false ad views or clicks.</p> },
+  { id: 'virtual', title: 'Coins, items and rewards', body: <p>Coins and unlocked items exist only inside a game. They have no value in money and cannot be exchanged or refunded. Progress is saved on your device: resetting it, clearing the app’s storage or uninstalling the game deletes it, and we cannot bring it back.</p> },
+  { id: 'ads', title: 'Ads', body: <p>Our games are free and show ads. Watching a rewarded ad is always optional. We do not control the products or websites that ads lead to.</p> },
+  { id: 'ip', title: 'Ownership', body: <p>The code, art, music, names and levels of our games belong to {SITE.name} or are used under licence. The Credits page of each game lists the open-source software in it.</p> },
+  { id: 'liability', title: 'No guarantee', body: <p>Our games are provided “as they are”. We work to keep them running well, but we cannot promise that they are free of faults on every device. As far as the law allows, we are not liable for indirect losses that come from using them. Nothing here limits rights you have as a consumer.</p> },
+  { id: 'changes', title: 'Changes', body: <p>We may update these terms. The date at the top shows the latest version, and playing on after a change means that you accept it.</p> },
+  { id: 'contact', title: 'Contact', body: <p>Questions about these terms: <a href={`mailto:${SITE.email}`}>{SITE.email}</a></p> },
+];
 
-            <section>
-              <h2 className="text-2xl font-bold text-slate-900 mb-4">3. Intellectual Property</h2>
-              <p>All content, including graphics, code, and gameplay mechanics, is the property of Night Rangers Arena and is protected by copyright laws.</p>
-            </section>
-
-            <section>
-              <h2 className="text-2xl font-bold text-slate-900 mb-4">4. User Conduct</h2>
-              <p>You agree not to engage in any behavior that disrupts the service or experience for other users, including hacking, cheating, or harassment.</p>
-            </section>
-
-            <section>
-              <h2 className="text-2xl font-bold text-slate-900 mb-4">5. Limitation of Liability</h2>
-              <p>Night Rangers Arena shall not be liable for any indirect, incidental, or consequential damages arising from your use of the service.</p>
-            </section>
-
-            <section>
-              <h2 className="text-2xl font-bold text-slate-900 mb-4">6. Changes to Terms</h2>
-              <p>We reserve the right to modify these terms at any time. Your continued use of the service after changes are posted constitutes acceptance of the new terms.</p>
-            </section>
-
-            <section>
-              <h2 className="text-2xl font-bold text-slate-900 mb-4">7. Contact Us</h2>
-              <p>If you have any questions about these Terms, please contact us at: <a href="mailto:aliahmad0262626@gmail.com" className="text-primary font-bold hover:underline">aliahmad0262626@gmail.com</a></p>
-            </section>
-          </div>
-        </div>
-      </div>
-      <Footer />
-    </main>
-  );
+export default function Terms() {
+  return <LegalPage title="Terms of Service" date={SITE.termsDate} intro="The short rules for playing our games." sections={sections} />;
 }
