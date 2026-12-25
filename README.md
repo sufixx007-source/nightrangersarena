@@ -7,7 +7,9 @@ Next.js site on Netlify: https://nightrangersarena.netlify.app (every push to `m
   new date in `site.ts`.
 - `public/games/`: icon and picture of each game. `public/app-ads.txt`: the AdMob seller line.
 
-A new game: add its icon and picture to `public/games/` and a block to `GAMES` in `src/data/site.ts`.
+A new game: add its icon (256 x 256) to `public/games/` and a block to `GAMES` in `src/data/site.ts`. Games with `soon: true` show
+"Coming soon" without a link: delete that field on the day the game is live on Google Play. A game with a wide `picture` gets a
+large block.
 
     npm ci
     npm run dev

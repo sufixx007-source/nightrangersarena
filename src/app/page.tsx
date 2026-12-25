@@ -27,7 +27,7 @@ export default function Home() {
         <section id="games" className="games">
           <h2>Our games</h2>
           <div className="game-list">
-            {GAMES.map((g) => (
+            {GAMES.filter((g) => g.picture).map((g) => (
               <article key={g.id} className="game">
                 {g.picture && <img className="game-pic" src={g.picture} alt={`${g.name}, a view from the game`} loading="lazy" />}
                 <div className="game-text">
@@ -44,6 +44,25 @@ export default function Home() {
               </article>
             ))}
           </div>
+          <ul className="cards">
+            {GAMES.filter((g) => !g.picture).map((g) => (
+              <li key={g.id} className="card">
+                <img src={g.icon} alt="" width={96} height={96} loading="lazy" />
+                <div>
+                  <h3>{g.name}</h3>
+                  <p className="game-kind">{g.kind}</p>
+                </div>
+                <p className="card-text">{g.text}</p>
+                {g.soon ? (
+                  <p className="card-soon">Coming soon</p>
+                ) : (
+                  <a className="card-link" href={playUrl(g.id)} target="_blank" rel="noopener noreferrer">
+                    Get it on Google Play
+                  </a>
+                )}
+              </li>
+            ))}
+          </ul>
         </section>
 
         <section className="promise">

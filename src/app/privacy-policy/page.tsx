@@ -4,7 +4,7 @@ import { SITE } from '@/data/site';
 
 export const metadata: Metadata = {
   title: 'Privacy Policy',
-  description: 'The one privacy policy for every Night Rangers Arena game: what is collected, why, and how to have it deleted.',
+  description: 'One privacy policy for every Night Rangers Arena game: what is collected, why, and how to have it deleted.',
   alternates: { canonical: '/privacy-policy' },
 };
 
@@ -22,8 +22,8 @@ const sections: Section[] = [
     body: (
       <>
         <p>
-          This policy applies to every game and app that {SITE.name} (“we”, “us”) publishes on Google Play, now and in the future, and to this website. Every
-          one of our games links to this page.
+          This policy applies to every game and app that {SITE.name} (“we”, “us”) publishes on Google Play, now and in the future, and to this website. It is the same
+          for all of them, and every one of our games links to this page.
         </p>
         <p>Our games have no user accounts. You never have to give us your name, email address, phone number or a password to play.</p>
       </>
@@ -36,8 +36,11 @@ const sections: Section[] = [
       <>
         <p>Your progress, coins, unlocked items and settings are saved on your own device. We do not receive a copy.</p>
         <p>
-          If a game lets you pick a photo (for example to turn it into a picture to colour), the photo is opened and changed on your device only. It is not
+          If a game lets you pick a photo (for example to turn it into a picture to color), the photo is opened and changed on your device only. It is not
           uploaded, and we cannot see it.
+        </p>
+        <p>
+          If you share a picture or a result from a game, your phone’s own share menu opens. It goes only to the app and the person you choose there.
         </p>
         <p>If device backup is switched on in your Android settings, Google may include a game’s saved data in your personal backup.</p>
       </>
@@ -118,7 +121,8 @@ const sections: Section[] = [
       <ul>
         <li>
           <strong>Ad consent:</strong> in the European Economic Area, the United Kingdom, Switzerland and other places where the law asks for it, a consent message
-          appears before personalised ads. You can change your answer later in the game’s Settings, under “Ad privacy”.
+          appears before ads are shown. Your answer also decides whether Google may use our play statistics for ads; the statistics themselves are part of every game. You can change your answer later in the game’s Settings, under “Ad
+          privacy”.
         </li>
         <li>
           <strong>Advertising ID:</strong> open your phone’s Settings, then Google or Privacy, then Ads, and choose “Delete advertising ID”. Ads are then no longer
@@ -139,7 +143,7 @@ const sections: Section[] = [
     body: (
       <>
         <p>
-          <strong>On your device:</strong> use “Reset progress” in the game’s Settings, clear the app’s storage in Android settings, or uninstall the game. This
+          <strong>On your device:</strong> use “Reset” or “Reset progress” in the game’s Settings, clear the app’s storage in Android settings, or uninstall the game. This
           removes everything the game has saved.
         </p>
         <p>
@@ -167,10 +171,10 @@ const sections: Section[] = [
         <p>
           Depending on where you live (for example under the GDPR, the UK GDPR or the California Consumer Privacy Act), you may have the right to see, correct, delete or
           receive a copy of data about you, to object to its use, to withdraw consent, to opt out of the sharing of data for targeted ads, and to complain to your
-          local data protection authority. To use any of these rights, write to {mail}. We will never treat you differently for doing so.
+          local data protection authority. You can opt out of targeted ads at any time by deleting the advertising ID as described above. To use any of these rights, write to {mail}. We will never treat you differently for doing so.
         </p>
         <p>
-          Our legal bases are your consent (personalised ads and the identifiers they use) and our legitimate interest in running, improving and protecting our games.
+          Our legal bases are your consent (personalized ads and the identifiers they use) and our legitimate interest in running, improving and protecting our games.
         </p>
       </>
     ),

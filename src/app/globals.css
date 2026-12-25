@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-/* The colours come from the studio's logo: a blue moon on the left, violet on the right, silver letters. */
+/* The colors come from the studio's logo: a blue moon on the left, violet on the right, silver letters. */
 :root {
   --night: #14205a;
   --deep: #0f1846;
@@ -207,6 +207,52 @@ a:focus-visible {
   .game:nth-child(even) .game-pic {
     order: 2;
   }
+}
+
+/* Games without a wide picture: small cards. */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr));
+  gap: 20px;
+  margin-top: 56px;
+}
+.card {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  grid-template-rows: auto 1fr auto;
+  gap: 14px 16px;
+  align-items: center;
+  padding: 20px;
+  border-radius: 22px;
+  background: #fff;
+  border: 1px solid var(--line);
+}
+.card img {
+  border-radius: 22px;
+}
+.card h3 {
+  font-size: 21px;
+}
+.card-text, .card-soon, .card-link {
+  grid-column: 1 / -1;
+}
+.card-text {
+  align-self: start;
+}
+.card-soon {
+  justify-self: start;
+  padding: 3px 14px;
+  border-radius: 99px;
+  background: #e8edff;
+  color: #34408a;
+  font-size: 15px;
+  font-weight: 600;
+}
+.card-link {
+  justify-self: start;
+  color: var(--blue);
+  font-weight: 700;
+  text-decoration: underline;
 }
 
 /* ---- promise */
