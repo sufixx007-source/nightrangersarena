@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
-import LegalPage, { type Section } from '@/components/LegalPage';
+import LegalPage from '@/components/LegalPage';
+import type { Section } from '@/data/policy';
 import { SITE } from '@/data/site';
 
 export const metadata: Metadata = {

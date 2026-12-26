@@ -1,10 +1,10 @@
 import type { Metadata, Viewport } from 'next';
-import { Chakra_Petch, Figtree } from 'next/font/google';
+import { Bagel_Fat_One, Onest } from 'next/font/google';
 import { SITE } from '@/data/site';
 import './globals.css';
 
-const display = Chakra_Petch({ variable: '--font-display', subsets: ['latin'], weight: ['600', '700'] });
-const text = Figtree({ variable: '--font-text', subsets: ['latin'] });
+const display = Bagel_Fat_One({ variable: '--font-display', subsets: ['latin'], weight: '400' });
+const text = Onest({ variable: '--font-text', subsets: ['latin'] });
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   icons: { icon: '/logo-128.webp', apple: '/logo-128.webp' },
 };
 
-export const viewport: Viewport = { themeColor: '#14205a' };
+export const viewport: Viewport = { themeColor: '#000000' };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (

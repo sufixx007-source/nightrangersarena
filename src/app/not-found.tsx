@@ -6,14 +6,12 @@ export default function NotFound() {
   return (
     <>
       <SiteHeader />
-      <main className="legal-head" style={{ minHeight: '60vh' }}>
-        <h1>This page does not exist</h1>
-        <p className="legal-intro">The address may have changed. Start again from the home page.</p>
-        <p style={{ marginTop: 26 }}>
-          <Link className="btn" href="/">
-            Home page
-          </Link>
-        </p>
+      <main className="wrap lost">
+        <h1>Nothing at this address</h1>
+        <p>The page may have moved. All games are on the home page.</p>
+        <Link className="btn" href="/">
+          Home page
+        </Link>
       </main>
       <SiteFooter />
     </>

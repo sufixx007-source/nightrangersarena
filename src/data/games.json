@@ -1,0 +1,122 @@
+[
+  {
+    "name": "Goods Sort Town",
+    "package": "com.nra.goods.sort",
+    "live": false,
+    "color": "#0a6d76",
+    "kind": "Sorting puzzle",
+    "text": "Put three of a kind on one shelf and they are sold. Clear the shelves before the clock runs out and build three stores with what you earn.",
+    "points": ["60 goods, from honey jars to toy rockets", "Chained shelves, gift boxes and frozen goods", "Three towns, each with a store to build"],
+    "policy": { "updated": "December 26, 2026" }
+  },
+  {
+    "name": "Pixel Frog Jam",
+    "package": "com.nra.pixel.frog",
+    "live": false,
+    "color": "#fb0390",
+    "kind": "Color puzzle",
+    "text": "Hungry frogs ride a belt around a picture made of cubes. Each one eats only its own color, so the order you send them in is everything.",
+    "points": ["A new picture in every level", "Surprise frogs, friends on a rope and a giant gulper", "Ten hats and six rooms to collect"],
+    "policy": { "updated": "December 26, 2026" }
+  },
+  {
+    "name": "Toy Screw Jam",
+    "package": "com.nra.toy.screw",
+    "live": false,
+    "color": "#fee603",
+    "kind": "3D screw puzzle",
+    "text": "Turn a toy with your finger, take out its screws in the right order and watch it come apart piece by piece.",
+    "points": ["More than 50 toys to take apart", "Secret screws, locks and hidden layers", "No timer, just a calm workbench"],
+    "policy": { "updated": "December 26, 2026" }
+  },
+  {
+    "name": "Juice Jug",
+    "package": "com.nra.juice.sort",
+    "live": false,
+    "color": "#4a14a0",
+    "kind": "Water sort puzzle",
+    "text": "Pour juice from glass to glass until every glass holds a single color. The liquid tilts, waves and ends in a small fountain.",
+    "points": ["Every level is solved once before you see it", "Corks, ice and layers that hide their color", "Signs on every color for players who need them"],
+    "policy": { "updated": "December 26, 2026" }
+  },
+  {
+    "name": "Word Search Panorama",
+    "package": "com.nra.word.panorama",
+    "live": false,
+    "color": "#2a8fdc",
+    "kind": "Word puzzle",
+    "text": "Find hidden words on photos of beautiful places. The letters that stay behind spell a greeting for your postcard.",
+    "points": ["53 places, each with its own quiet sound", "One golden word per board that is not on the list", "All photos and words work offline"],
+    "policy": { "updated": "December 26, 2026" }
+  },
+  {
+    "name": "Nutty Rings",
+    "package": "com.nra.nutty.rings",
+    "live": false,
+    "color": "#fce0a6",
+    "kind": "Brain puzzle",
+    "text": "Colorful rings hang in each other. Turn one until its gap lets the next one go, and free the whole knot. Rusty the red panda helps.",
+    "points": ["Rings, rods, nuts and bombs", "First levels made by hand, then they never run out", "No timer at all"],
+    "policy": { "updated": "December 26, 2026" }
+  },
+  {
+    "name": "Pixel Museum",
+    "package": "com.nra.pixel.museum",
+    "live": false,
+    "color": "#ffc21a",
+    "kind": "Paint by number",
+    "text": "Tap a number and watch the color pour over the paper. Every finished picture gets a frame and hangs on your own museum wall.",
+    "points": ["302 pictures in 16 rooms", "Turn your own photo into a picture to paint", "Squares, beads or cross-stitch"],
+    "policy": { "updated": "December 26, 2026", "photos": true, "sharing": true }
+  },
+  {
+    "name": "Cooking Bay",
+    "package": "com.nra.cooking.bay",
+    "live": false,
+    "color": "#16d5d8",
+    "kind": "Restaurant game",
+    "text": "Six restaurants in a sunny harbor town, and all of them are yours. Fry, stack, boil and serve while the pan is hot.",
+    "points": ["Burgers, pancakes, tacos, noodles, pizza and kebab", "Guests who remember how you treat them", "Kitchen upgrades you feel at once"],
+    "policy": { "updated": "December 26, 2026" }
+  },
+  {
+    "name": "Balloon Patrol",
+    "package": "com.nra.balloon.rise",
+    "live": false,
+    "color": "#01a4fd",
+    "kind": "Arcade",
+    "text": "One brave balloon goes up by itself. You guard it with a finger and knock everything out of its way.",
+    "points": ["24 huge things to knock down", "Turbo runs and a rocket ride", "One more try starts at once"],
+    "policy": { "updated": "December 26, 2026" }
+  },
+  {
+    "name": "Cube Conquest",
+    "package": "com.nra.cube.conquest",
+    "live": false,
+    "color": "#fe6500",
+    "kind": "Land battle",
+    "text": "Draw a loop, close it and the land inside is yours. Take real countries from clever computer rivals, without any internet.",
+    "points": ["146 countries with their real outline", "Countries with their own rule", "24 cubes that paint the land their way"],
+    "policy": { "updated": "December 26, 2026" }
+  },
+  {
+    "name": "Real Sheru Bhai Taxi Simulator",
+    "package": "com.nra.turkey.taxi",
+    "live": true,
+    "color": "#e8a400",
+    "kind": "Driving simulator",
+    "text": "Start with one cab. Pick up passengers across a 3D city, beat the clock through crowded markets and earn your way to a better ride.",
+    "points": ["A 3D city to learn by heart", "Markets, highways and the clock", "Better cabs as you earn"],
+    "policy": { "updated": "December 26, 2026", "unity": true }
+  },
+  {
+    "name": "Sheru Bhai Van Simulator Game",
+    "package": "com.nra.van",
+    "live": true,
+    "color": "#1c5fd0",
+    "kind": "Driving simulator",
+    "text": "Run a passenger van from Central Station to the coast. Board your riders, drive smoothly, arrive on time and grow a fleet.",
+    "points": ["Routes from the station to the coast", "Passengers who notice how you drive", "A fleet of vans to grow"],
+    "policy": { "updated": "December 26, 2026", "unity": true }
+  }
+]
