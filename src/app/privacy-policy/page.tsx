@@ -17,8 +17,8 @@ export default function PrivacyPolicy() {
     <LegalPage title="Privacy Policy" date={SITE.policyDate} intro="This text covers all our games. Looking for one of them? Its own page is right here." sections={policySections()}>
       <nav className="wrap pick" aria-label="Privacy policy of one game">
         {GAMES.map((g) => (
-          <Link key={g.slug} href={`/privacy-policy/${g.slug}`} style={{ background: g.color, color: g.ink }}>
-            <img src={g.icon} alt="" width={40} height={40} />
+          <Link key={g.slug} href={`/privacy-policy/${g.slug}`}>
+            <img src={g.icon} alt="" width={44} height={44} />
             {g.name}
           </Link>
         ))}

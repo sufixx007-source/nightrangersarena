@@ -1,69 +1,91 @@
 import Link from 'next/link';
-import type { CSSProperties } from 'react';
+import GameCard from '@/components/GameCard';
+import Hills from '@/components/Hills';
 import SiteFooter from '@/components/SiteFooter';
 import SiteHeader from '@/components/SiteHeader';
-import { GAMES } from '@/data/games';
+import { gameBySlug, GAMES } from '@/data/games';
 import { SITE } from '@/data/site';
 
+/** Who stands on the hill at the top, from back to front. Their places are in globals.css (.on-<name>). */
+const SCENE = ['balloon-patrol', 'pixel-museum', 'cooking-bay', 'pixel-frog-jam', 'cube-conquest'];
+/** Pictures from three upright games next to the promise. */
+const FAN = ['pixel-frog-jam', 'toy-screw-jam', 'word-search-panorama'];
+
 export default function Home() {
-  const crew = GAMES.filter((g) => g.hero);
   return (
     <>
       <SiteHeader />
       <main>
-        <section className="stage">
-          <div className="wrap stage-in">
-            <h1>Games for people who stay up one level too long.</h1>
-            <p>
-              {SITE.name} makes free Android games: puzzles, arcade and a few taxis. They start fast, run well on older phones and never ask you to sign up.
-            </p>
-            <p className="stage-go">
-              <a className="btn" href="#games">
-                Pick a game
-              </a>
-              <a className="btn btn-line" href={SITE.play} target="_blank" rel="noopener noreferrer">
-                Google Play
-              </a>
-            </p>
+        <section className="hello">
+          <span className="cloud cloud-a" />
+          <span className="cloud cloud-b" />
+          <span className="cloud cloud-c" />
+          <Hills />
+          <div className="wrap hello-in">
+            <div className="hello-text">
+              <h1>Sort, pour, cook and conquer.</h1>
+              <p>{SITE.name} makes free Android games. They start fast, run well on older phones and need no account.</p>
+              <div className="go">
+                <a className="btn" href="#games">
+                  See the games
+                </a>
+                <a className="btn btn-plain" href={SITE.play} target="_blank" rel="noopener noreferrer">
+                  Google Play
+                </a>
+              </div>
+            </div>
+            <div className="scene" aria-hidden="true">
+              {SCENE.map((slug) => {
+                const hero = gameBySlug(slug)?.hero;
+                return (
+                  hero && (
+                    <span key={slug} className={`on on-${slug}`}>
+                      <img src={hero} alt="" />
+                    </span>
+                  )
+                );
+              })}
+            </div>
           </div>
-          <div className="crew" aria-hidden="true">
-            {crew.map((g, i) => (
-              <img key={g.slug} src={g.hero!} alt="" style={{ '--i': i } as CSSProperties} />
+        </section>
+
+        <section id="games" className="wrap games">
+          <h2>Our games</h2>
+          <div className="cards">
+            {GAMES.map((g) => (
+              <GameCard key={g.slug} game={g} />
             ))}
           </div>
         </section>
 
-        <section id="games" className="tiles" aria-label="Our games">
-          {GAMES.map((g) => (
-            <Link key={g.slug} href={`/games/${g.slug}`} className={`tile ${g.hero ? '' : 'tile-photo'}`} style={{ background: g.color, color: g.ink }}>
-              <span className="tile-text">
-                <strong>{g.name}</strong>
-                <span>{g.kind}</span>
-                <em>{g.live ? 'On Google Play' : 'Coming soon'}</em>
-              </span>
-              <img src={g.hero ?? g.icon} alt="" loading="lazy" />
-            </Link>
-          ))}
-        </section>
-
-        <section className="wrap promise">
-          <h2>What you can count on</h2>
-          <dl>
-            <div>
-              <dt>Free, all of it</dt>
-              <dd>Ads pay for our games. The ones with a reward are always your choice, and no level needs one.</dd>
+        <section className="promise">
+          <div className="wrap promise-in">
+            <div className="fan" aria-hidden="true">
+              {FAN.map((slug) => {
+                const shot = gameBySlug(slug)?.shots[0];
+                return shot && <img key={slug} src={shot} alt="" width={540} height={960} loading="lazy" />;
+              })}
             </div>
             <div>
-              <dt>Your phone is good enough</dt>
-              <dd>Small downloads, a graphics setting in every new game, and 30 or 60 frames per second, as you like it.</dd>
+              <h2>What you can count on</h2>
+              <dl>
+                <div>
+                  <dt>Free, all of it</dt>
+                  <dd>Ads pay for our games. The ones with a reward are always your choice, and no level needs one.</dd>
+                </div>
+                <div>
+                  <dt>Your phone is good enough</dt>
+                  <dd>Small downloads, a graphics setting in every new game, and 30 or 60 frames per second, as you like it.</dd>
+                </div>
+                <div>
+                  <dt>Nobody asks who you are</dt>
+                  <dd>
+                    No account and no email. What little is collected is written down in plain words in our <Link href="/privacy-policy">privacy policy</Link>.
+                  </dd>
+                </div>
+              </dl>
             </div>
-            <div>
-              <dt>Nobody asks who you are</dt>
-              <dd>
-                No account and no email. What little is collected is written down in plain words in our <Link href="/privacy-policy">privacy policy</Link>.
-              </dd>
-            </div>
-          </dl>
+          </div>
         </section>
       </main>
       <SiteFooter />

@@ -1,6 +1,8 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
+import type { CSSProperties } from 'react';
+import GameCard, { GamePicture } from '@/components/GameCard';
 import SiteFooter from '@/components/SiteFooter';
 import SiteHeader from '@/components/SiteHeader';
 import { gameBySlug, GAMES } from '@/data/games';
@@ -20,25 +22,27 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function GamePage({ params }: Props) {
   const g = gameBySlug((await params).slug);
   if (!g) notFound();
+  // The four games that follow this one in the list.
+  const at = GAMES.indexOf(g), next = [...GAMES.slice(at + 1), ...GAMES.slice(0, at)].slice(0, 4);
   return (
     <>
       <SiteHeader />
       <main>
-        <section className="game-top" style={{ background: g.color, color: g.ink }}>
+        <section className="game-top" style={{ '--c': g.color } as CSSProperties}>
           <div className="wrap game-top-in">
             <div>
               <p className="game-kind">{g.kind}</p>
               <h1>{g.name}</h1>
               <p className="game-text">{g.text}</p>
               {g.live ? (
-                <a className="btn btn-dark" href={g.store} target="_blank" rel="noopener noreferrer">
+                <a className="btn" href={g.store} target="_blank" rel="noopener noreferrer">
                   Get it on Google Play
                 </a>
               ) : (
                 <p className="game-soon">Coming soon to Google Play</p>
               )}
             </div>
-            <img className={g.hero ? 'game-hero' : 'game-hero game-hero-icon'} src={g.hero ?? g.icon} alt="" />
+            <GamePicture game={g} className="game-pic" />
           </div>
         </section>
         {g.shots.length > 0 && (
@@ -71,6 +75,14 @@ export default async function GamePage({ params }: Props) {
             <p>
               Or write to <a href={`mailto:${SITE.email}?subject=${encodeURIComponent(g.name)}`}>{SITE.email}</a>
             </p>
+          </div>
+        </section>
+        <section className="wrap games games-next">
+          <h2>More games</h2>
+          <div className="cards">
+            {next.map((n) => (
+              <GameCard key={n.slug} game={n} />
+            ))}
           </div>
         </section>
       </main>

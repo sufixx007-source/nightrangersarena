@@ -12,7 +12,7 @@ interface Entry {
   package: string;
   /** On Google Play. false: "Coming soon", without a link. */
   live: boolean;
-  /** The color of the game's tile and pages. */
+  /** The color of the game's card and pages. */
   color: string;
   kind: string;
   text: string;
@@ -34,8 +34,6 @@ export interface Game extends Entry {
   icon: string;
   hero: string | null;
   shots: string[];
-  /** Letters on the game's color: dark or white. */
-  ink: string;
   store: string;
 }
 
@@ -44,11 +42,6 @@ export const slugOf = (name: string): string =>
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-|-$/g, '');
-
-function inkOn(color: string): string {
-  const [r, g, b] = [1, 3, 5].map((i) => parseInt(color.slice(i, i + 2), 16) / 255).map((v) => (v <= 0.04045 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4));
-  return 0.2126 * r + 0.7152 * g + 0.0722 * b > 0.3 ? '#17103a' : '#ffffff';
-}
 
 const has = (file: string): boolean => existsSync(join(process.cwd(), 'public', file));
 
@@ -61,7 +54,6 @@ export const GAMES: Game[] = (list as Entry[]).map((g) => {
     icon: has(`${dir}icon.webp`) ? `${dir}icon.webp` : '/logo-128.webp',
     hero: has(`${dir}hero.webp`) ? `${dir}hero.webp` : null,
     shots,
-    ink: inkOn(g.color),
     store: `https://play.google.com/store/apps/details?id=${g.package}`,
   };
 });

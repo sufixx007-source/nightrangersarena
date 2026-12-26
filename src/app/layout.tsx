@@ -1,9 +1,9 @@
 import type { Metadata, Viewport } from 'next';
-import { Bagel_Fat_One, Onest } from 'next/font/google';
+import { Baloo_2, Onest } from 'next/font/google';
 import { SITE } from '@/data/site';
 import './globals.css';
 
-const display = Bagel_Fat_One({ variable: '--font-display', subsets: ['latin'], weight: '400' });
+const display = Baloo_2({ variable: '--font-display', subsets: ['latin'] });
 const text = Onest({ variable: '--font-text', subsets: ['latin'] });
 
 export const metadata: Metadata = {
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   icons: { icon: '/logo-128.webp', apple: '/logo-128.webp' },
 };
 
-export const viewport: Viewport = { themeColor: '#000000' };
+export const viewport: Viewport = { themeColor: '#ffffff' };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (

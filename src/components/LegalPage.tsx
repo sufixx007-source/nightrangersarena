@@ -1,6 +1,8 @@
-import type { ReactNode } from 'react';
+import Link from 'next/link';
+import type { CSSProperties, ReactNode } from 'react';
 import type { Game } from '@/data/games';
 import type { Section } from '@/data/policy';
+import { GamePicture } from './GameCard';
 import SiteFooter from './SiteFooter';
 import SiteHeader from './SiteHeader';
 
@@ -20,20 +22,19 @@ export default function LegalPage({ title, date, intro, sections, game, children
     <>
       <SiteHeader />
       <main className="legal">
-        <header className="legal-top" style={game && { background: game.color, color: game.ink }}>
+        <header className="legal-top" style={game && ({ '--c': game.color } as CSSProperties)}>
           <div className="wrap legal-top-in">
             <div>
               {game && (
                 <p className="legal-game">
-                  <img src={game.icon} alt="" width={44} height={44} />
-                  {game.name}
+                  <Link href={`/games/${game.slug}`}>{game.name}</Link>
                 </p>
               )}
               <h1>{title}</h1>
               <p className="legal-intro">{intro}</p>
               <p className="legal-date">Last updated {date}</p>
             </div>
-            {game?.hero && <img className="legal-hero" src={game.hero} alt="" />}
+            {game && <GamePicture game={game} className="legal-pic" />}
           </div>
         </header>
         {children}

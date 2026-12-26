@@ -11,7 +11,7 @@ Add one entry to `src/data/games.json`. That is all: the home page, `/games/<nam
 | --- | --- |
 | `name`, `package` | name and app ID; the address is made from the name |
 | `live` | `false`: "Coming soon" without a link. `true` on the day the game is on Google Play |
-| `color` | background of its tile and pages (dark or white letters are chosen by themselves) |
+| `color` | color of its card; its pages take a light shade of it |
 | `kind`, `text`, `points` | a few words, one or two sentences, three facts |
 | `policy.updated` | the date on its privacy page |
 | `policy.photos`, `policy.sharing`, `policy.unity` | `true` if the game opens photos, shares pictures, is made with Unity: adds the sentences about it |
