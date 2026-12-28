@@ -21,6 +21,7 @@ const ext = (href: string, text: string) => (
 /** Without a game: the text for all games together. */
 export function policySections(game?: Game): Section[] {
   const it = game ? game.name : 'our games', It = game ? game.name : 'Our games', s = Boolean(game), photos = !game || game.policy.photos, sharing = !game || game.policy.sharing, unity = !game || game.policy.unity;
+  const stats = !game || game.policy.analytics !== false, backup = !game || game.policy.backup !== false, adult = Boolean(game?.policy.adult);
   return [
     {
       id: 'scope',
@@ -55,7 +56,7 @@ export function policySections(game?: Game): Section[] {
             </p>
           )}
           {sharing && <p>When you share a picture, your phone’s own share menu opens. The picture goes only to the app and the person you choose there.</p>}
-          <p>If backup is switched on in your Android settings, Google may include the saved game in your personal backup.</p>
+          {backup && <p>If backup is switched on in your Android settings, Google may include the saved game in your personal backup.</p>}
         </>
       ),
     },
@@ -64,7 +65,9 @@ export function policySections(game?: Game): Section[] {
       title: 'What is collected',
       body: (
         <>
-          <p>The Google services built into {it} collect the following automatically:</p>
+          <p>
+            {stats ? `The Google services built into ${it} collect the following automatically:` : `${It} itself collects nothing. The ad service in it, Google AdMob, collects the following automatically when the phone is online:`}
+          </p>
           <dl className="facts">
             <div>
               <dt>Phone and app</dt>
@@ -72,23 +75,25 @@ export function policySections(game?: Game): Section[] {
             </div>
             <div>
               <dt>Identifiers</dt>
-              <dd>The Android advertising ID and an app instance ID. You can reset or delete the advertising ID in your phone’s settings.</dd>
+              <dd>The Android advertising ID and {stats ? 'an app instance ID' : 'similar IDs that belong to the app on your phone'}. You can reset or delete the advertising ID in your phone’s settings.</dd>
             </div>
             <div>
               <dt>Rough location</dt>
               <dd>The city or region that can be worked out from your internet address. {s ? 'The game does' : 'Our games do'} not ask for your precise (GPS) location.</dd>
             </div>
-            <div>
-              <dt>Play activity</dt>
-              <dd>Which level was started, won or lost, which helper was used, and how long a session lasted.</dd>
-            </div>
+            {stats && (
+              <div>
+                <dt>Play activity</dt>
+                <dd>Which level was started, won or lost, which helper was used, and how long a session lasted.</dd>
+              </div>
+            )}
             <div>
               <dt>Ad activity</dt>
               <dd>Which ads were requested, shown, tapped or watched to the end.</dd>
             </div>
             <div>
               <dt>Diagnostics</dt>
-              <dd>Crash details and performance figures, such as the frame rate.</dd>
+              <dd>{stats ? 'Crash details and performance figures, such as the frame rate.' : 'Crash details and performance figures of the ad service, such as how fast it starts.'}</dd>
             </div>
           </dl>
           <p>We do not collect your contacts, messages, call logs, files, or recordings from the microphone or camera.</p>
@@ -102,8 +107,8 @@ export function policySections(game?: Game): Section[] {
         <ul>
           <li>To show ads, which keep {it} free, and to limit how often you see the same ad.</li>
           <li>To give you the reward after you chose to watch a rewarded ad.</li>
-          <li>To see which levels are too hard or too easy, and which phones need a lighter version.</li>
-          <li>To find and fix crashes, and to detect fraud and invalid ad traffic.</li>
+          {stats && <li>To see which levels are too hard or too easy, and which phones need a lighter version.</li>}
+          <li>{stats ? 'To find and fix crashes, and to detect fraud and invalid ad traffic.' : 'To measure how ads perform, and to detect fraud and invalid ad traffic.'}</li>
         </ul>
       ),
     },
@@ -118,11 +123,13 @@ export function policySections(game?: Game): Section[] {
               <strong>Google AdMob</strong> (ads): {ext('https://policies.google.com/privacy', 'Google Privacy Policy')} and{' '}
               {ext('https://policies.google.com/technologies/partner-sites', 'how Google uses data from apps that use its services')}
             </li>
+            {stats && (
+              <li>
+                <strong>Google Analytics for Firebase</strong> (play statistics): {ext('https://firebase.google.com/support/privacy', 'Firebase privacy information')}
+              </li>
+            )}
             <li>
-              <strong>Google Analytics for Firebase</strong> (play statistics): {ext('https://firebase.google.com/support/privacy', 'Firebase privacy information')}
-            </li>
-            <li>
-              <strong>Google Play services</strong> (needed by the two above): {ext('https://policies.google.com/privacy', 'Google Privacy Policy')}
+              <strong>Google Play services</strong> (needed by {stats ? 'the two above' : 'AdMob'}): {ext('https://policies.google.com/privacy', 'Google Privacy Policy')}
             </li>
             {unity && (
               <li>
@@ -149,7 +156,7 @@ export function policySections(game?: Game): Section[] {
             interests.
           </li>
           <li>
-            <strong>Rewarded ads</strong> are always your choice. No level needs one.
+            <strong>Rewarded ads</strong> are always your choice. No {adult ? 'part of the game' : 'level'} needs one.
           </li>
           <li>
             <strong>Playing offline:</strong> {s ? 'the game works' : 'most of our games work'} without a connection. Nothing is sent until the phone is online again.
@@ -163,11 +170,11 @@ export function policySections(game?: Game): Section[] {
       body: (
         <>
           <p>
-            <strong>On your phone:</strong> use “Reset” in the game’s Settings, clear the app’s storage in the Android settings, or uninstall the game. This removes everything the
+            <strong>On your phone:</strong> use “{game?.policy.reset ?? 'Reset'}” in the game’s Settings, clear the app’s storage in the Android settings, or uninstall the game. This removes everything the
             game has saved.
           </p>
           <p>
-            <strong>Statistics about your phone:</strong> write to {mail} with the name of the game{game ? ` (${game.name})` : ''} and your advertising ID, which your phone shows in
+            <strong>{stats ? 'Statistics about your phone' : 'Ad data about your phone'}:</strong> {stats ? 'write' : 'delete the advertising ID as described above, or write'} to {mail} with the name of the game{game ? ` (${game.name})` : ''} and your advertising ID, which your phone shows in
             its ad settings. We will ask for the matching data to be deleted and answer within 30 days.
           </p>
         </>
@@ -178,8 +185,10 @@ export function policySections(game?: Game): Section[] {
       title: 'How long it is kept',
       body: (
         <p>
-          Play statistics tied to a phone are kept for up to 14 months in Google Analytics for Firebase and are then deleted automatically. Totals that no longer point to any phone may
-          be kept longer. Google keeps ad data for the periods stated in its own policy.
+          {stats
+            ? 'Play statistics tied to a phone are kept for up to 14 months in Google Analytics for Firebase and are then deleted automatically. Totals that no longer point to any phone may be kept longer.'
+            : 'We keep no data about you or your phone ourselves.'}{' '}
+          Google keeps ad data for the periods stated in its own policy.
         </p>
       ),
     },
@@ -203,7 +212,10 @@ export function policySections(game?: Game): Section[] {
       title: 'Children',
       body: (
         <p>
-          {It} {s ? 'is' : 'are'} made for a general audience and {s ? 'is' : 'are'} not directed at children under 13 (or the higher minimum age in your country). We do not knowingly
+          {adult
+            ? `${It} is made for adults (18 and over). It shows realistic fights and shooting and is not meant for children or teenagers.`
+            : `${It} ${s ? 'is' : 'are'} made for a general audience and ${s ? 'is' : 'are'} not directed at children under 13 (or the higher minimum age in your country).`}{' '}
+          We do not knowingly
           collect personal information from children. If you believe a child has given us personal information, write to {mail} and we will delete it.
         </p>
       ),
@@ -237,9 +249,9 @@ export function policySections(game?: Game): Section[] {
 }
 
 /** The four things most people want to know, above the long text. */
-export const IN_SHORT: { title: string; text: string }[] = [
+export const inShort = (game?: Game): { title: string; text: string }[] => [
   { title: 'No account', text: 'No name, no email, no password. You just play.' },
   { title: 'Progress stays with you', text: 'Levels and coins are saved on your phone, not with us.' },
-  { title: 'Google shows the ads', text: 'AdMob and Firebase receive device and play data, listed below.' },
+  { title: 'Google shows the ads', text: game?.policy.analytics === false ? 'Only AdMob receives device and ad data, listed below.' : 'AdMob and Firebase receive device and play data, listed below.' },
   { title: 'You can have it deleted', text: 'One email is enough. We answer within 30 days.' },
 ];

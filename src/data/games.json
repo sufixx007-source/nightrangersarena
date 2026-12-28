@@ -100,6 +100,16 @@
     "policy": { "updated": "December 26, 2026" }
   },
   {
+    "name": "World Gangster",
+    "package": "com.nra.world.gangster",
+    "live": false,
+    "color": "#ff6a2b",
+    "kind": "Open world action, 18+",
+    "text": "A whole crime city on an island. Drive, fly and fight your way through 30 story jobs, take the streets from four gangs and stay ahead of the police.",
+    "points": ["28 vehicles, from a motorbike to a flying car", "A house of your own with a pool and a garage", "Ads only when you ask for a reward"],
+    "policy": { "updated": "December 28, 2026", "analytics": false, "backup": false, "adult": true, "reset": "New game" }
+  },
+  {
     "name": "Real Sheru Bhai Taxi Simulator",
     "package": "com.nra.turkey.taxi",
     "live": true,

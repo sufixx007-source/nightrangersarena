@@ -25,7 +25,7 @@ export default async function GamePolicy({ params }: Props) {
   if (!g) notFound();
   return (
     <LegalPage title="Privacy Policy" date={g.policy.updated} game={g} intro={`What ${g.name} knows about you, what it does not, and how to have it deleted.`} sections={policySections(g)}>
-      <InShort />
+      <InShort game={g} />
     </LegalPage>
   );
 }

@@ -25,6 +25,14 @@ interface Entry {
     sharing?: boolean;
     /** Made with the Unity engine. */
     unity?: boolean;
+    /** false: no Google Analytics for Firebase in it. The only Google service is AdMob. */
+    analytics?: boolean;
+    /** false: Android's own backup is switched off for this game. */
+    backup?: boolean;
+    /** Only for adults, for example because of realistic fights. */
+    adult?: boolean;
+    /** What the button in Settings that deletes the saved game is called, if not "Reset". */
+    reset?: string;
   };
   /** Only if the address must differ from the name. */
   slug?: string;
