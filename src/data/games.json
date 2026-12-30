@@ -140,6 +140,16 @@
     "policy": { "updated": "December 30, 2026", "reset": "Reset progress" }
   },
   {
+    "name": "Aqua Slide",
+    "package": "com.nra.splash.chute",
+    "live": false,
+    "color": "#0aa5d8",
+    "kind": "Water slide racing",
+    "text": "Race seven rivals down giant water slides on an inflatable float. Flip in the air to fill your turbo and splash into the last pool for up to five times the coins.",
+    "points": ["1000 levels in four water parks", "12 floats, each with its own perk", "No ad and no banner while you ride"],
+    "policy": { "updated": "December 30, 2026", "reset": "Start over" }
+  },
+  {
     "name": "Real Sheru Bhai Taxi Simulator",
     "package": "com.nra.turkey.taxi",
     "live": true,
