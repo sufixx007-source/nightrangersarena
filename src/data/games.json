@@ -110,6 +110,16 @@
     "policy": { "updated": "December 28, 2026", "analytics": false, "backup": false, "adult": true, "reset": "New game" }
   },
   {
+    "name": "Wood Craft",
+    "package": "com.nra.cozy.lathe",
+    "live": false,
+    "color": "#c9793a",
+    "kind": "Wood carving",
+    "text": "Carve a log on the lathe, paint, burn or dip it, and hand it to the customer at your window. The best pieces stand in your own showroom.",
+    "points": ["1000 orders, no two alike", "40 workshops, from a forest cabin to a seaside shed", "Resin, laser, fire and stencils to decorate with"],
+    "policy": { "updated": "December 30, 2026", "reset": "Reset progress" }
+  },
+  {
     "name": "Real Sheru Bhai Taxi Simulator",
     "package": "com.nra.turkey.taxi",
     "live": true,
