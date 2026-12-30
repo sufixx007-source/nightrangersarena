@@ -120,6 +120,16 @@
     "policy": { "updated": "December 30, 2026", "reset": "Reset progress" }
   },
   {
+    "name": "Pizza Shop",
+    "package": "com.nra.pizza.shop",
+    "live": false,
+    "color": "#2ea4fb",
+    "kind": "Idle restaurant game",
+    "text": "Bake pizzas, stack the boxes high and serve a hungry line. Hire a team and turn a small corner shop into six busy branches.",
+    "points": ["Six branches, from a sunny corner shop to the Moon", "1,000 shifts with small goals, rainy days and parties", "24 famous guests to meet"],
+    "policy": { "updated": "December 30, 2026", "reset": "Start again" }
+  },
+  {
     "name": "Real Sheru Bhai Taxi Simulator",
     "package": "com.nra.turkey.taxi",
     "live": true,
