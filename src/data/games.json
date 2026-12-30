@@ -150,6 +150,56 @@
     "policy": { "updated": "December 30, 2026", "reset": "Start over" }
   },
   {
+    "name": "Tumble Guys",
+    "package": "com.nra.boing.bash",
+    "live": false,
+    "color": "#2e9bff",
+    "kind": "Party knockout",
+    "text": "Run, jump and dive through silly obstacle courses against 15 funny bots. Three rounds, and only one takes the crown.",
+    "points": ["46 maps and 150 short levels", "24 skins, from a ninja panda to a little dragon", "Plays without internet, with no waiting for others"],
+    "policy": { "updated": "December 30, 2026", "reset": "Reset progress" }
+  },
+  {
+    "name": "Acrylic Nails",
+    "package": "com.nra.swirl.shine",
+    "live": false,
+    "color": "#b52bd6",
+    "kind": "Nail art salon",
+    "text": "Build the nail, file it, swirl your colors in water and dip. Cure it under the lamp, add charms and show the whole hand.",
+    "points": ["50 levels in five salons", "Water marble, tape, charms and neon that glows in the dark", "A lookbook that keeps every set you make"],
+    "policy": { "updated": "December 30, 2026", "reset": "Reset progress", "saving": true }
+  },
+  {
+    "name": "Bus Loop",
+    "package": "com.nra.hop.stop",
+    "live": false,
+    "color": "#4cc3ff",
+    "kind": "Bus puzzle",
+    "text": "Tap a bus out of the jam, fill it with riders of its color and keep a bay free. Empty the whole lot to win.",
+    "points": ["1000 levels, and every one can be won", "Five towns to build and decorate", "A symbol for every color, easy for every eye"],
+    "policy": { "updated": "December 30, 2026", "reset": "Reset progress" }
+  },
+  {
+    "name": "Cafe Rush",
+    "package": "com.nra.cafe.rush",
+    "live": false,
+    "color": "#f2427c",
+    "kind": "Coffee shop game",
+    "text": "Pull espresso, steam the milk and pour latte art in a warm little coffee shop with a cat. Invent a drink of your own and watch the guests ask for it.",
+    "points": ["16 drinks to learn, and your own to invent", "Draw latte art and keep it in an album", "A corner cafe, a rainy book shop and a rooftop"],
+    "policy": { "updated": "December 30, 2026", "reset": "Reset progress" }
+  },
+  {
+    "name": "Kick & Break",
+    "package": "com.nra.bonko.toybox",
+    "live": false,
+    "color": "#5a35e0",
+    "kind": "Ragdoll fun",
+    "text": "Fling a soft plush doll across the room, bonk it with funny toys and watch it wobble back up. Friendly cartoon fun without blood.",
+    "points": ["300 short levels and 10 silly bosses", "10 rooms, each with its own physics", "13 funny toys, from a boxing glove to a giant duck"],
+    "policy": { "updated": "December 30, 2026", "reset": "Reset progress", "sharing": true }
+  },
+  {
     "name": "Real Sheru Bhai Taxi Simulator",
     "package": "com.nra.turkey.taxi",
     "live": true,

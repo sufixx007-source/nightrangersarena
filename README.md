@@ -17,7 +17,7 @@ Add one entry to `src/data/games.json`. That is all: the home page, `/games/<nam
 | `policy.analytics`, `policy.backup` | `false` if the game has no Google Analytics, or does not take part in Android's backup: leaves out the sentences about it |
 | `policy.adult` | `true` for a game that is only for adults |
 | `policy.reset` | what the button that deletes the saved game is called, if not "Reset" |
-| `policy.photos`, `policy.sharing`, `policy.unity` | `true` if the game opens photos, shares pictures, is made with Unity: adds the sentences about it |
+| `policy.photos`, `policy.saving`, `policy.sharing`, `policy.unity` | `true` if the game opens photos, saves pictures to the gallery, shares pictures, is made with Unity: adds the sentences about it |
 
 Pictures (all optional) go into `public/games/<name-with-dashes>/`: `icon.webp` (256 x 256), `hero.webp` (the figure without its
 background), `1.webp`, `2.webp` … (screenshots).

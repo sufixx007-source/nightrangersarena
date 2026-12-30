@@ -1,5 +1,5 @@
 // The privacy policy: one text for all games. For a single game the sentences name it, and what only some games do (photos,
-// sharing, the Unity engine) is there only when games.json says so. Change the text here, then the dates in site.ts and
+// saving, sharing, the Unity engine) is there only when games.json says so. Change the text here, then the dates in site.ts and
 // games.json.
 import type { ReactNode } from 'react';
 import type { Game } from './games';
@@ -20,7 +20,7 @@ const ext = (href: string, text: string) => (
 
 /** Without a game: the text for all games together. */
 export function policySections(game?: Game): Section[] {
-  const it = game ? game.name : 'our games', It = game ? game.name : 'Our games', s = Boolean(game), photos = !game || game.policy.photos, sharing = !game || game.policy.sharing, unity = !game || game.policy.unity;
+  const it = game ? game.name : 'our games', It = game ? game.name : 'Our games', s = Boolean(game), photos = !game || game.policy.photos, sharing = !game || game.policy.sharing, saving = !game || game.policy.saving, unity = !game || game.policy.unity;
   const stats = !game || game.policy.analytics !== false, backup = !game || game.policy.backup !== false, adult = Boolean(game?.policy.adult);
   return [
     {
@@ -54,6 +54,9 @@ export function policySections(game?: Game): Section[] {
               {game ? 'You can pick a photo and turn it into a picture to paint.' : 'If a game lets you pick a photo (for example to turn it into a picture to paint), this happens on your phone only.'} The photo is
               opened and changed on your phone. It is not uploaded, and we cannot see it.
             </p>
+          )}
+          {saving && (
+            <p>{game ? 'When you take a picture, the game saves it to your phone’s own gallery.' : 'If a game lets you save a picture, it goes to your phone’s own gallery.'} It is not uploaded, and we cannot see it.</p>
           )}
           {sharing && <p>When you share a picture, your phone’s own share menu opens. The picture goes only to the app and the person you choose there.</p>}
           {backup && <p>If backup is switched on in your Android settings, Google may include the saved game in your personal backup.</p>}

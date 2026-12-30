@@ -23,6 +23,8 @@ interface Entry {
     photos?: boolean;
     /** The game can share a picture through the phone's share menu. */
     sharing?: boolean;
+    /** The game can save a picture to the phone's gallery. */
+    saving?: boolean;
     /** Made with the Unity engine. */
     unity?: boolean;
     /** false: no Google Analytics for Firebase in it. The only Google service is AdMob. */
