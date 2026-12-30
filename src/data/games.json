@@ -130,6 +130,16 @@
     "policy": { "updated": "December 30, 2026", "reset": "Start again" }
   },
   {
+    "name": "Hole Master",
+    "package": "com.nra.hole.voyage",
+    "live": false,
+    "color": "#1593ff",
+    "kind": "Hole game",
+    "text": "Slide a hungry hole through a toy town and swallow what fits. Every bite makes it bigger, from traffic cones to whole towers.",
+    "points": ["1000 levels in five worlds, from a toy city to a neon harbor", "Battle rivals, clear the whole map or race for points", "22 rims to wear and 40 golden relics to find"],
+    "policy": { "updated": "December 30, 2026", "reset": "Reset progress" }
+  },
+  {
     "name": "Real Sheru Bhai Taxi Simulator",
     "package": "com.nra.turkey.taxi",
     "live": true,
