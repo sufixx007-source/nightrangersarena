@@ -260,6 +260,16 @@
     "policy": { "updated": "January 1, 2027", "reset": "Reset progress" }
   },
   {
+    "name": "Highway Rush",
+    "package": "com.nra.apex.throttle",
+    "live": false,
+    "color": "#e3202b",
+    "kind": "Motorcycle traffic racing",
+    "text": "Ride heavy motorcycles through busy traffic, seen through the rider’s eyes. Split lanes, pass close, draft behind trucks and outrun the police.",
+    "points": ["4 heavy bikes, each with its own cockpit and sound", "30 missions in 5 places, with 5 rivals to beat", "Sunny days, golden sunsets, neon nights and storms"],
+    "policy": { "updated": "January 1, 2027", "reset": "Reset progress" }
+  },
+  {
     "name": "Real Sheru Bhai Taxi Simulator",
     "package": "com.nra.turkey.taxi",
     "live": true,
