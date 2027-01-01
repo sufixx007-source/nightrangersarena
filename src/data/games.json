@@ -111,13 +111,13 @@
   },
   {
     "name": "Wood Craft",
-    "package": "com.nra.cozy.lathe",
+    "package": "com.nra.wood.craft",
     "live": false,
     "color": "#c9793a",
     "kind": "Wood carving",
     "text": "Carve a log on the lathe, paint, burn or dip it, and hand it to the customer at your window. The best pieces stand in your own showroom.",
     "points": ["1000 orders, no two alike", "40 workshops, from a forest cabin to a seaside shed", "Resin, laser, fire and stencils to decorate with"],
-    "policy": { "updated": "December 30, 2026", "reset": "Reset progress" }
+    "policy": { "updated": "January 1, 2027", "reset": "Reset progress" }
   },
   {
     "name": "Pizza Shop",
@@ -131,53 +131,53 @@
   },
   {
     "name": "Hole Master",
-    "package": "com.nra.hole.voyage",
+    "package": "com.nra.hole.master",
     "live": false,
     "color": "#1593ff",
     "kind": "Hole game",
     "text": "Slide a hungry hole through a toy town and swallow what fits. Every bite makes it bigger, from traffic cones to whole towers.",
     "points": ["1000 levels in five worlds, from a toy city to a neon harbor", "Battle rivals, clear the whole map or race for points", "22 rims to wear and 40 golden relics to find"],
-    "policy": { "updated": "December 30, 2026", "reset": "Reset progress" }
+    "policy": { "updated": "January 1, 2027", "reset": "Reset progress" }
   },
   {
     "name": "Aqua Slide",
-    "package": "com.nra.splash.chute",
+    "package": "com.nra.aqua.slide",
     "live": false,
     "color": "#0aa5d8",
     "kind": "Water slide racing",
     "text": "Race seven rivals down giant water slides on an inflatable float. Flip in the air to fill your turbo and splash into the last pool for up to five times the coins.",
     "points": ["1000 levels in four water parks", "12 floats, each with its own perk", "No ad and no banner while you ride"],
-    "policy": { "updated": "December 30, 2026", "reset": "Start over" }
+    "policy": { "updated": "January 1, 2027", "reset": "Start over" }
   },
   {
     "name": "Tumble Guys",
-    "package": "com.nra.boing.bash",
+    "package": "com.nra.tumble.guys",
     "live": false,
     "color": "#2e9bff",
     "kind": "Party knockout",
     "text": "Run, jump and dive through silly obstacle courses against 15 funny bots. Three rounds, and only one takes the crown.",
     "points": ["46 maps and 150 short levels", "24 skins, from a ninja panda to a little dragon", "Plays without internet, with no waiting for others"],
-    "policy": { "updated": "December 30, 2026", "reset": "Reset progress" }
+    "policy": { "updated": "January 1, 2027", "reset": "Reset progress" }
   },
   {
     "name": "Acrylic Nails",
-    "package": "com.nra.swirl.shine",
+    "package": "com.nra.acrylic.nails",
     "live": false,
     "color": "#b52bd6",
     "kind": "Nail art salon",
     "text": "Build the nail, file it, swirl your colors in water and dip. Cure it under the lamp, add charms and show the whole hand.",
     "points": ["50 levels in five salons", "Water marble, tape, charms and neon that glows in the dark", "A lookbook that keeps every set you make"],
-    "policy": { "updated": "December 30, 2026", "reset": "Reset progress", "saving": true }
+    "policy": { "updated": "January 1, 2027", "reset": "Reset progress", "saving": true }
   },
   {
     "name": "Bus Loop",
-    "package": "com.nra.hop.stop",
+    "package": "com.nra.bus.loop",
     "live": false,
     "color": "#4cc3ff",
     "kind": "Bus puzzle",
     "text": "Tap a bus out of the jam, fill it with riders of its color and keep a bay free. Empty the whole lot to win.",
     "points": ["1000 levels, and every one can be won", "Five towns to build and decorate", "A symbol for every color, easy for every eye"],
-    "policy": { "updated": "December 30, 2026", "reset": "Reset progress" }
+    "policy": { "updated": "January 1, 2027", "reset": "Reset progress" }
   },
   {
     "name": "Cafe Rush",
@@ -191,17 +191,17 @@
   },
   {
     "name": "Kick & Break",
-    "package": "com.nra.bonko.toybox",
+    "package": "com.nra.kickbreak",
     "live": false,
     "color": "#5a35e0",
     "kind": "Ragdoll fun",
     "text": "Fling a soft plush doll across the room, bonk it with funny toys and watch it wobble back up. Friendly cartoon fun without blood.",
     "points": ["300 short levels and 10 silly bosses", "10 rooms, each with its own physics", "13 funny toys, from a boxing glove to a giant duck"],
-    "policy": { "updated": "December 30, 2026", "reset": "Reset progress", "sharing": true }
+    "policy": { "updated": "January 1, 2027", "reset": "Reset progress", "sharing": true }
   },
   {
     "name": "Burger Shop",
-    "package": "com.nra.sizzle.diner",
+    "package": "com.nra.burger.shop",
     "live": false,
     "color": "#ff8a1c",
     "kind": "Burger tycoon",
@@ -211,7 +211,7 @@
   },
   {
     "name": "Shadow Dash",
-    "package": "com.nra.neon.prowl",
+    "package": "com.nra.shadow.dash",
     "live": false,
     "color": "#2f59d8",
     "kind": "Stealth action",
@@ -221,7 +221,7 @@
   },
   {
     "name": "City Mart",
-    "package": "com.nra.cart.kingdom",
+    "package": "com.nra.city.mart",
     "live": false,
     "color": "#ffd800",
     "kind": "Idle supermarket game",
@@ -231,7 +231,7 @@
   },
   {
     "name": "Tower Smash",
-    "package": "com.nra.aisle.blaster",
+    "package": "com.nra.tower.smash",
     "live": false,
     "color": "#1f6bff",
     "kind": "Physics cannon game",
@@ -241,7 +241,7 @@
   },
   {
     "name": "Dino Kingdom",
-    "package": "com.nra.amber.pack",
+    "package": "com.nra.dino.kingdom",
     "live": false,
     "color": "#ff5a14",
     "kind": "Dino adventure",
@@ -251,7 +251,7 @@
   },
   {
     "name": "Jail Rush",
-    "package": "com.nra.happy.warden",
+    "package": "com.nra.jail.rush",
     "live": false,
     "color": "#ff9416",
     "kind": "Idle management game",
