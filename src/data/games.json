@@ -200,6 +200,66 @@
     "policy": { "updated": "December 30, 2026", "reset": "Reset progress", "sharing": true }
   },
   {
+    "name": "Burger Shop",
+    "package": "com.nra.sizzle.diner",
+    "live": false,
+    "color": "#ff8a1c",
+    "kind": "Burger tycoon",
+    "text": "Start with one grill and a few hungry guests. Stack the burgers, serve the line and grow a tiny stand into a chain of dream diners.",
+    "points": ["30 cities, from a beachside shack to the Moon", "1,000 levels with small goals and chests", "A drive-thru, a delivery scooter and a sky lounge"],
+    "policy": { "updated": "January 1, 2027", "reset": "Reset progress" }
+  },
+  {
+    "name": "Shadow Dash",
+    "package": "com.nra.neon.prowl",
+    "live": false,
+    "color": "#2f59d8",
+    "kind": "Stealth action",
+    "text": "Guide a quick agent through mazes full of guards, cameras and laser gates. Stay out of the light and strike from behind.",
+    "points": ["Five missions, one of them new every day", "Four places, from a cargo yard to a frozen lab", "No blood: guards vanish in a shower of gems"],
+    "policy": { "updated": "January 1, 2027", "reset": "Reset progress" }
+  },
+  {
+    "name": "City Mart",
+    "package": "com.nra.cart.kingdom",
+    "live": false,
+    "color": "#ffd800",
+    "kind": "Idle supermarket game",
+    "text": "Unload the truck, fill the shelves and check out the line. Hire a team and grow one small store into a whole chain.",
+    "points": ["30 branches, each with its own rule", "1,000 levels with small goals and chests", "Drive a pallet train with a mountain of boxes"],
+    "policy": { "updated": "January 1, 2027", "reset": "Reset progress" }
+  },
+  {
+    "name": "Tower Smash",
+    "package": "com.nra.aisle.blaster",
+    "live": false,
+    "color": "#1f6bff",
+    "kind": "Physics cannon game",
+    "text": "Aim a toy cannon, let go and watch the whole shelf come down. Cans clatter, jars shatter and soda rockets take off.",
+    "points": ["1,000 levels in 25 stores", "Five kinds of balls and five cannons", "A daily shelf, a 60-second frenzy and a boss raid"],
+    "policy": { "updated": "January 1, 2027", "reset": "Reset progress" }
+  },
+  {
+    "name": "Dino Kingdom",
+    "package": "com.nra.amber.pack",
+    "live": false,
+    "color": "#ff5a14",
+    "kind": "Dino adventure",
+    "text": "Hatch as a little raptor, bite, evolve and lead your own pack across wild islands full of amber and very big neighbors.",
+    "points": ["25 worlds with four islands each", "1,000 stages and 100 giants to beat", "Eight kinds of friends to hatch"],
+    "policy": { "updated": "January 1, 2027", "reset": "Reset progress" }
+  },
+  {
+    "name": "Jail Rush",
+    "package": "com.nra.happy.warden",
+    "live": false,
+    "color": "#ff9416",
+    "kind": "Idle management game",
+    "text": "Run the kindest jail in the world. Check the guests in, hand out uniforms, serve lunch and send everyone home with a smile.",
+    "points": ["30 places, from a sunny town to the Moon", "1,000 levels with small goals and chests", "Day and night, with funny guests to catch"],
+    "policy": { "updated": "January 1, 2027", "reset": "Reset progress" }
+  },
+  {
     "name": "Real Sheru Bhai Taxi Simulator",
     "package": "com.nra.turkey.taxi",
     "live": true,
